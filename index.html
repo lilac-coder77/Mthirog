@@ -1,0 +1,997 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#f5f3ee">
+
+<meta name="description" content="MTHIROG — Luxury interior design studio.">
+
+<title>MTHIROG | Interior Design Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+
+--cream:#f5f3ee;
+
+--ink:#252722;
+
+--gold:#a78c64;
+
+--muted:#85847b;
+
+--line:#dedbd2;
+
+}
+
+* {
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+}
+
+html {scroll-behavior:smooth;}
+
+body {
+
+background:var(--cream);
+
+color:var(--ink);
+
+font-family:'DM Sans',sans-serif;
+
+font-weight:300;
+
+}
+
+a {text-decoration:none;color:inherit;}
+
+header {
+
+height:85px;
+
+padding:0 7%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+border-bottom:1px solid var(--line);
+
+position:sticky;
+
+top:0;
+
+background:var(--cream);
+
+z-index:100;
+
+}
+
+.logo {
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:32px;
+
+letter-spacing:5px;
+
+}
+
+.logo span {
+
+display:block;
+
+font:8px 'DM Sans',sans-serif;
+
+letter-spacing:3px;
+
+color:var(--muted);
+
+}
+
+nav {
+
+display:flex;
+
+align-items:center;
+
+gap:30px;
+
+}
+
+nav a {
+
+font-size:10px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+}
+
+nav a:hover {color:var(--gold);}
+
+.menu {
+
+display:none;
+
+background:none;
+
+border:0;
+
+font-size:25px;
+
+}
+
+.hero {
+
+min-height:680px;
+
+height:85vh;
+
+display:flex;
+
+align-items:center;
+
+padding:8%;
+
+color:white;
+
+background:
+
+linear-gradient(90deg,rgba(0,0,0,.48),rgba(0,0,0,.05)),
+
+url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85') center/cover;
+
+}
+
+.hero-content {max-width:650px;}
+
+.eyebrow {
+
+font-size:10px;
+
+letter-spacing:4px;
+
+margin-bottom:25px;
+
+}
+
+.hero h1 {
+
+font:300 clamp(65px,9vw,110px)/.95 'Cormorant Garamond',serif;
+
+}
+
+.hero p {
+
+font-size:13px;
+
+line-height:2;
+
+max-width:390px;
+
+margin:28px 0 35px;
+
+color:#eeeae3;
+
+}
+
+.btn {
+
+display:inline-block;
+
+padding:17px 27px;
+
+background:var(--cream);
+
+color:var(--ink);
+
+font-size:10px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+transition:.3s;
+
+}
+
+.btn:hover {
+
+background:transparent;
+
+color:white;
+
+border:1px solid white;
+
+}
+
+section {padding:105px 8%;}
+
+.label {
+
+font-size:10px;
+
+letter-spacing:3px;
+
+color:var(--gold);
+
+margin-bottom:20px;
+
+}
+
+.title {
+
+font:300 clamp(42px,6vw,68px)/1.05 'Cormorant Garamond',serif;
+
+}
+
+.intro {
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:10%;
+
+align-items:center;
+
+}
+
+.description {
+
+font-size:13px;
+
+line-height:2.2;
+
+color:var(--muted);
+
+margin-top:25px;
+
+}
+
+.intro img {
+
+width:100%;
+
+height:480px;
+
+object-fit:cover;
+
+}
+
+.projects {background:#ebe8e0;}
+
+.heading {
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:50px;
+
+}
+
+.project-grid {
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:45px 25px;
+
+}
+
+.project-card {overflow:hidden;}
+
+.project-card img {
+
+width:100%;
+
+height:390px;
+
+object-fit:cover;
+
+transition:transform .6s;
+
+}
+
+.project-card:hover img {transform:scale(1.04);}
+
+.project-info {
+
+display:flex;
+
+justify-content:space-between;
+
+padding-top:18px;
+
+}
+
+.project-info h3 {
+
+font:30px 'Cormorant Garamond',serif;
+
+}
+
+.project-info span {
+
+font-size:9px;
+
+letter-spacing:2px;
+
+color:var(--muted);
+
+padding-top:12px;
+
+}
+
+.services {text-align:center;}
+
+.services-intro {
+
+max-width:450px;
+
+margin:25px auto 60px;
+
+font-size:13px;
+
+line-height:2;
+
+color:var(--muted);
+
+}
+
+.service-grid {
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+border-top:1px solid var(--line);
+
+border-bottom:1px solid var(--line);
+
+}
+
+.service {
+
+padding:50px 20px;
+
+border-right:1px solid var(--line);
+
+}
+
+.service:last-child {border:0;}
+
+.service small {color:var(--gold);}
+
+.service h3 {
+
+font:30px 'Cormorant Garamond',serif;
+
+margin:20px 0;
+
+}
+
+.service p {
+
+font-size:12px;
+
+line-height:2;
+
+color:var(--muted);
+
+}
+
+.statement {
+
+background:#282923;
+
+color:var(--cream);
+
+text-align:center;
+
+padding:120px 8%;
+
+}
+
+.statement h2 {
+
+font:300 clamp(40px,7vw,75px)/1.15 'Cormorant Garamond',serif;
+
+max-width:850px;
+
+margin:auto;
+
+}
+
+.statement p {
+
+margin-top:30px;
+
+font-size:10px;
+
+letter-spacing:3px;
+
+color:#b9b7ae;
+
+}
+
+.contact {
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:10%;
+
+}
+
+.contact-details {
+
+font-size:13px;
+
+line-height:2.5;
+
+color:var(--muted);
+
+margin-top:30px;
+
+}
+
+form {
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+input,textarea {
+
+width:100%;
+
+background:transparent;
+
+border:0;
+
+border-bottom:1px solid var(--line);
+
+padding:16px 0;
+
+outline:none;
+
+font:12px 'DM Sans',sans-serif;
+
+border-radius:0;
+
+}
+
+input:focus,textarea:focus {border-color:var(--gold);}
+
+textarea {min-height:110px;resize:vertical;}
+
+form button {
+
+background:var(--ink);
+
+color:white;
+
+border:1px solid var(--ink);
+
+padding:18px;
+
+font-size:10px;
+
+letter-spacing:2px;
+
+}
+
+footer {
+
+background:#282923;
+
+color:var(--cream);
+
+padding:50px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+footer p {
+
+font-size:9px;
+
+letter-spacing:2px;
+
+color:#aaa99f;
+
+}
+
+.reveal {
+
+opacity:0;
+
+transform:translateY(25px);
+
+transition:.8s;
+
+}
+
+.reveal.visible {
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+@media(max-width:760px) {
+
+header {height:72px;padding:0 6%;}
+
+.logo {font-size:27px;}
+
+.menu {display:block;}
+
+nav {
+
+display:none;
+
+position:absolute;
+
+top:72px;
+
+left:0;
+
+right:0;
+
+background:var(--cream);
+
+padding:30px;
+
+flex-direction:column;
+
+align-items:flex-start;
+
+border-bottom:1px solid var(--line);
+
+}
+
+nav.open {display:flex;}
+
+.hero {min-height:600px;height:78vh;padding:8%;}
+
+.hero h1 {font-size:72px;}
+
+section {padding:75px 7%;}
+
+.intro,.contact {grid-template-columns:1fr;gap:35px;}
+
+.intro img {height:340px;}
+
+.project-grid {grid-template-columns:1fr;gap:40px;}
+
+.project-card img {height:320px;}
+
+.service-grid {grid-template-columns:1fr;}
+
+.service {border-right:0;border-bottom:1px solid var(--line);}
+
+.service:last-child {border:0;}
+
+.statement {padding:90px 7%;}
+
+footer {flex-direction:column;gap:25px;text-align:center;}
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+html {scroll-behavior:auto;}
+
+.reveal {opacity:1;transform:none;transition:none;}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<a href="#home" class="logo">
+
+MTHIROG
+
+<span>INTERIOR DESIGN STUDIO</span>
+
+</a>
+
+<button class="menu" id="menu" aria-label="Open menu">☰</button>
+
+<nav id="nav">
+
+<a href="#home">Home</a>
+
+<a href="#about">Studio</a>
+
+<a href="#projects">Portfolio</a>
+
+<a href="#services">Services</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="eyebrow">THE ART OF CONSIDERED LIVING</div>
+
+<h1>Spaces that<br><em>feel like you.</em></h1>
+
+<p>
+
+Thoughtfully curated interiors.
+
+Timeless materials. Beautifully considered spaces.
+
+Discover the world of MTHIROG.
+
+</p>
+
+<a href="#projects" class="btn">Explore our work ↗</a>
+
+</div>
+
+</section>
+
+<section class="intro reveal" id="about">
+
+<div>
+
+<div class="label">01 — THE STUDIO</div>
+
+<h2 class="title">Beauty lives<br>in the details.</h2>
+
+<p class="description">
+
+At MTHIROG, we believe a beautiful space
+
+is more than an arrangement of furniture.
+
+It is an expression of identity, emotion
+
+and everyday living.
+
+<br><br>
+
+Our philosophy is simple: less, but better.
+
+We combine refined textures, organic forms
+
+and thoughtful details to create timeless interiors.
+
+</p>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Luxury interior">
+
+</section>
+
+<section class="projects" id="projects">
+
+<div class="heading reveal">
+
+<div>
+
+<div class="label">02 — SELECTED WORK</div>
+
+<h2 class="title">A study in spaces.</h2>
+
+</div>
+
+</div>
+
+<div class="project-grid">
+
+<article class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Residential interior">
+
+<div class="project-info">
+
+<h3>The Residence</h3>
+
+<span>RESIDENTIAL</span>
+
+</div>
+
+</article>
+
+<article class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Minimalist interior">
+
+<div class="project-info">
+
+<h3>Quiet Luxury</h3>
+
+<span>CONTEMPORARY</span>
+
+</div>
+
+</article>
+
+<article class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Elegant living room">
+
+<div class="project-info">
+
+<h3>Soft Geometry</h3>
+
+<span>MINIMALISM</span>
+
+</div>
+
+</article>
+
+<article class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85" alt="Luxury interior details">
+
+<div class="project-info">
+
+<h3>The Atelier</h3>
+
+<span>CURATED LIVING</span>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="services reveal" id="services">
+
+<div class="label">03 — WHAT WE DO</div>
+
+<h2 class="title">Designed around you.</h2>
+
+<p class="services-intro">
+
+From the first concept to the final detail,
+
+every element is carefully considered.
+
+</p>
+
+<div class="service-grid">
+
+<article class="service">
+
+<small>01</small>
+
+<h3>Interior Design</h3>
+
+<p>Personalised interiors shaped around your lifestyle and vision.</p>
+
+</article>
+
+<article class="service">
+
+<small>02</small>
+
+<h3>Space Planning</h3>
+
+<p>Intelligent layouts balancing functionality and beauty.</p>
+
+</article>
+
+<article class="service">
+
+<small>03</small>
+
+<h3>Styling & Detail</h3>
+
+<p>Materials, furnishings and finishing touches that bring spaces to life.</p>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="statement">
+
+<h2>A space should never just look beautiful. It should feel beautiful.</h2>
+
+<p>THE MTHIROG DESIGN PHILOSOPHY</p>
+
+</section>
+
+<section class="contact reveal" id="contact">
+
+<div>
+
+<div class="label">04 — GET IN TOUCH</div>
+
+<h2 class="title">Let's create<br>something lasting.</h2>
+
+<p class="description">
+
+Have a project in mind?
+
+We'd love to hear about your vision.
+
+Let's start a conversation.
+
+</p>
+
+<div class="contact-details">
+
+INTERIOR DESIGN STUDIO<br>
+
+By appointment<br>
+
+<a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a>
+
+</div>
+
+</div>
+
+<form id="contactForm">
+
+<input type="text" name="name" placeholder="Your name" required>
+
+<input type="email" name="email" placeholder="Your email" required>
+
+<input type="text" name="project" placeholder="Project type">
+
+<textarea name="message" placeholder="Tell us about your vision..." required></textarea>
+
+<button type="submit">SEND AN ENQUIRY ↗</button>
+
+</form>
+
+</section>
+
+</main>
+
+<footer>
+
+<a href="#home" class="logo">
+
+MTHIROG
+
+<span>INTERIOR DESIGN STUDIO</span>
+
+</a>
+
+<p>© 2026 MTHIROG. ALL RIGHTS RESERVED.</p>
+
+<p>DESIGNED WITH INTENTION.</p>
+
+</footer>
+
+<script>
+
+const menu = document.getElementById('menu');
+
+const nav = document.getElementById('nav');
+
+menu.addEventListener('click', () => {
+
+const open = nav.classList.toggle('open');
+
+menu.textContent = open ? '×' : '☰';
+
+menu.setAttribute('aria-expanded', open);
+
+});
+
+document.querySelectorAll('#nav a').forEach(link => {
+
+link.addEventListener('click', () => {
+
+nav.classList.remove('open');
+
+menu.textContent = '☰';
+
+menu.setAttribute('aria-expanded', 'false');
+
+});
+
+});
+
+const observer = new IntersectionObserver(entries => {
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting) {
+
+entry.target.classList.add('visible');
+
+observer.unobserve(entry.target);
+
+}
+
+});
+
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+document.getElementById('contactForm').addEventListener('submit', e => {
+
+e.preventDefault();
+
+const data = new FormData(e.target);
+
+const subject = encodeURIComponent('MTHIROG Website Enquiry');
+
+const body = encodeURIComponent(
+
+'Name: '+data.get('name')+
+
+'\nEmail: '+data.get('email')+
+
+'\nProject: '+data.get('project')+
+
+'\nMessage: '+data.get('message')
+
+);
+
+window.location.href =
+
+'mailto:eur884@icloud.com?subject='+subject+
+
+'&body='+body;
+
+});
+
+</script>
+
+</body>
+
+</html>
